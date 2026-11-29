@@ -89,6 +89,37 @@ export const projectSections: ProjectSection[] = [
 
 export const projects: Project[] = [
 	{
+		title: 'Cold Check',
+		href: 'https://neovand.github.io/cold-check/',
+		repo: 'https://github.com/NeoVand/cold-check',
+		desc: 'With Pouyan Jahangiri, I developed a method that learns which constraints hold in solved examples, then uses those constraints to fill in a partial solution. Fitting the Sudoku rule to solved 9×9 boards took 15–22 milliseconds on one CPU core. It solved all 412,786 Sudoku-Extreme puzzles on each of three fits, using search only when the rule could no longer force a move. The same rule solved test boards from 4×4 to 25×25 without retraining.',
+		highlights: [
+			'15–22 milliseconds on one CPU core',
+			'all 412,786 Sudoku-Extreme puzzles on each of three fits',
+			'4×4 to 25×25 without retraining'
+		],
+		tags: [
+			'ai',
+			'ml',
+			'research',
+			'cold attention',
+			'algorithmic reasoning',
+			'Sudoku',
+			'mazes',
+			'CLRS-30',
+			'When the Check Is the Algorithm'
+		],
+		accent: null,
+		ground: null,
+		img: '/media/cold-check.jpg',
+		video: '/media/cold-check.mp4',
+		links: [
+			{ label: 'Paper', href: 'https://neovand.github.io/cold-check/paper/main.pdf' },
+			{ label: 'Video', href: 'https://www.youtube.com/watch?v=iO_ta9JF4Hg' }
+		],
+		section: 'ai-ml-research'
+	},
+	{
 		title: 'Cold Attention',
 		href: 'https://neovand.github.io/cold-attention/',
 		repo: 'https://github.com/NeoVand/cold-attention',
@@ -816,6 +847,14 @@ export const media: MediaItem[] = [
 		source: 'MIT Media Lab',
 		img: '/media/press/mit-media-lab.jpg',
 		video: false
+	},
+	{
+		href: 'https://www.youtube.com/watch?v=iO_ta9JF4Hg',
+		title: 'Attention at Absolute Zero: Training Neural Networks for Algorithmic Reasoning',
+		short: 'Attention at Absolute Zero',
+		source: 'YouTube',
+		img: '/media/press/iO_ta9JF4Hg.jpg',
+		video: true
 	},
 	{
 		href: 'https://www.youtube.com/watch?v=RTVMdf301sg',
