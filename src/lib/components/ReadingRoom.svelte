@@ -53,6 +53,15 @@
 			: ''
 	);
 
+	function abstractMarkup(text: string) {
+		// Keep abstract text literal except for the indices and powers in equations.
+		return text
+			.replaceAll('&', '&amp;')
+			.replaceAll('<', '&lt;')
+			.replaceAll('>', '&gt;')
+			.replace(/&lt;(\/?(?:sub|sup))&gt;/g, '<$1>');
+	}
+
 	function decoded(img: HTMLImageElement) {
 		if (img.decode) return img.decode().catch(() => {});
 		return new Promise<void>((r) => {
@@ -568,7 +577,7 @@
 					if (e.propertyName === 'max-height' && absOpen) abstractEl.style.maxHeight = 'none';
 				}}
 			>
-				{paper.abstract}
+				{@html abstractMarkup(paper.abstract)}
 			</p>
 			{#if moreShown}
 				<button class="more" type="button" onclick={toggleAbstract}

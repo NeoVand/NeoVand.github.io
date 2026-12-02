@@ -231,7 +231,7 @@ export const projects: Project[] = [
 		links: [
 			{
 				label: 'Paper',
-				href: 'https://neovand.github.io/gravitational-camera/gravitational-camera.pdf'
+				href: 'https://arxiv.org/abs/2612.01537'
 			},
 			{
 				label: 'Demos',
@@ -714,6 +714,18 @@ export const projects: Project[] = [
 	}
 ];
 export const preprints: Paper[] = [
+	{
+		slug: 'gravitational-camera',
+		title: 'Gravitational Camera: A Thought Experiment',
+		venue: 'arXiv · 2026',
+		pdf: '/papers/gravitational-camera.pdf',
+		arxiv: 'https://arxiv.org/abs/2612.01537',
+		pages: 61,
+		pageSize: { width: 720, height: 932 },
+		authors: 'Mostafa ‘Neo’ Mohsenvand',
+		abstract:
+			'We analyze an idealized gravitational camera, an array of point sensors that each measure the electric and magnetic parts of the tidal tensor, ℰ<sub>ij</sub> and ℬ<sub>ij</sub>, with arbitrarily small noise, and derive within linearized gravity what it can learn of ordinary matter. Our central result is that, to first order in the mass of a probe, the field outside a body fixes only the harmonic moments of its density, which is Newton’s shell theorem, whereas at second order it fixes the whole density. The energy that a passing mass leaves in the body is read from the mass’s own loss of speed, and its values on the paths that miss the body determine the density. The mechanism is the commutator [Q<sub>h</sub>, Q̇<sub>g</sub>] = iℏ∫ρ ∇h · ∇g dV of the mass moments, realized classically by thermal fluctuations or by the energy a tide adds; to leading order, tides of degree up to m reach exactly the polynomials P with ∇<sup>2m</sup>P = 0. This is what remains in classical physics of the holography of information argued for quantum gravity; a black hole, by contrast, returns only its mass, spin and Hawking temperature. We also show that near-zone imaging has an angular resolution Δθ = 4.43/q<sub>c</sub> with q<sub>c</sub> e<sup>−q<sub>c</sub></sup> = 1/(π SNR), improving only as the logarithm of the sensitivity; that the thermal glow of matter follows from Hawking’s absorption coefficient α = 16πGη/c<sup>3</sup>, with η the shear viscosity at terahertz frequencies, and is bounded for any material by a sum rule; and that a single reading, 𝒲 = ℰ + iℬ, consists of four invariants, an orientation and the velocity of its rest frame, which gives a sensor’s own velocity and separates up to four crossing waves. We apply these results to the Earth, compact binaries, the Galaxy and a primordial graviton background at 0.905 K.'
+	},
 	{
 		slug: 'sketchpad',
 		title: 'Sketchpad: certified exact arithmetic with a small vision-language model',
