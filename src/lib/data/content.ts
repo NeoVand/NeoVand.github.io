@@ -115,7 +115,7 @@ export const projects: Project[] = [
 		video: '/media/cold-check.mp4',
 		links: [
 			{ label: 'Paper', href: 'https://neovand.github.io/cold-check/paper/main.pdf' },
-			{ label: 'Video', href: 'https://www.youtube.com/watch?v=iO_ta9JF4Hg' }
+			{ label: 'Video', href: 'https://youtu.be/cH0w2RKlS5s' }
 		],
 		section: 'ai-ml-research'
 	},
@@ -861,11 +861,11 @@ export const media: MediaItem[] = [
 		video: false
 	},
 	{
-		href: 'https://www.youtube.com/watch?v=iO_ta9JF4Hg',
+		href: 'https://youtu.be/cH0w2RKlS5s',
 		title: 'Attention at Absolute Zero: Training Neural Networks for Algorithmic Reasoning',
 		short: 'Attention at Absolute Zero',
 		source: 'YouTube',
-		img: '/media/press/iO_ta9JF4Hg.jpg',
+		img: '/media/press/cH0w2RKlS5s.jpg',
 		video: true
 	},
 	{
