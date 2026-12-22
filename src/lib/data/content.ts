@@ -51,7 +51,7 @@ export const projectSections: ProjectSection[] = [
 	{
 		id: 'physics-research',
 		title: 'Physics Research',
-		description: 'Mathematical results in gravitational imaging and interference geometry.'
+		description: 'Black hole horizons, gravitational imaging, and interference geometry.'
 	},
 	{
 		id: 'artificial-life-research',
@@ -92,7 +92,7 @@ export const projects: Project[] = [
 		title: 'Cold Check',
 		href: 'https://neovand.github.io/cold-check/',
 		repo: 'https://github.com/NeoVand/cold-check',
-		desc: 'With Pouyan Jahangiri, I developed a method that learns which constraints hold in solved examples, then uses those constraints to fill in a partial solution. Fitting the Sudoku rule to solved 9×9 boards took 15–22 milliseconds on one CPU core. It solved all 412,786 Sudoku-Extreme puzzles on each of three fits, using search only when the rule could no longer force a move. The same rule solved test boards from 4×4 to 25×25 without retraining.',
+		desc: 'We developed a method that learns which constraints hold in solved examples, then uses those constraints to fill in a partial solution. Fitting the Sudoku rule to solved 9×9 boards took 15–22 milliseconds on one CPU core. It solved all 412,786 Sudoku-Extreme puzzles on each of three fits, using search only when the rule could no longer force a move. The same rule solved test boards from 4×4 to 25×25 without retraining.',
 		highlights: [
 			'15–22 milliseconds on one CPU core',
 			'all 412,786 Sudoku-Extreme puzzles on each of three fits',
@@ -213,6 +213,32 @@ export const projects: Project[] = [
 		img: '/media/macmac.jpg',
 		video: null,
 		section: 'ai-ml-research'
+	},
+	{
+		title: 'Black Hole Spin Limit',
+		href: 'https://neovand.github.io/black-hole-spin-limit/',
+		repo: 'https://github.com/NeoVand/black-hole-spin-limit',
+		desc: 'I proved Hennig’s 2014 conjecture on how horizon area limits a black hole’s spin and charge in anti–de Sitter space. The proof covers stable, axisymmetric horizons of spherical topology for any cosmological constant, assuming the dominant energy condition. An imbalance in the electromagnetic field between the poles tightens the bound. At maximum spin, no electric or magnetic field crosses an uncharged horizon, even if the black hole changes with time.',
+		highlights: [
+			'proved Hennig’s 2014 conjecture',
+			'any cosmological constant',
+			'no electric or magnetic field crosses an uncharged horizon'
+		],
+		tags: [
+			'research',
+			'general relativity',
+			'AdS',
+			'Kerr',
+			'Meissner effect',
+			'polar asymmetry',
+			'Cauchy–Schwarz'
+		],
+		accent: '#efb971',
+		ground: 'linear-gradient(135deg,#171310,#030305)',
+		img: '/media/black-hole-spin-limit.jpg',
+		video: '/media/black-hole-spin-limit.mp4',
+		links: [{ label: 'Paper', href: 'https://neovand.github.io/black-hole-spin-limit/letter.pdf' }],
+		section: 'physics-research'
 	},
 	{
 		title: 'Gravitational Camera',
