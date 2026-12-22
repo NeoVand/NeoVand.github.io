@@ -18,7 +18,7 @@ export const meta = {
 	footer: '© 2025 Neo Mohsenvand'
 };
 export const bio =
-	'I’m a <strong>researcher, engineer, and designer</strong>. I like following a question from its mathematical foundations through experiments and working software, then building ways for other people to explore it.<br /><br />My <strong>independent research</strong> includes new attention mechanisms, small language models that calculate with visual scratchpads, and a theory of imaging with gravity. I write papers, train models, and build the systems and interfaces that put those ideas to the test. I also make interactive books, artificial-life simulations, and visual experiments that let people explore mathematics, physics, and computation for themselves.<br /><br />I’m <strong>Chief AI Architect for Global Finance at Caterpillar</strong>, where I design and build AI products, develop shared infrastructure, and teach engineers and leaders. Previously, I led wearable AI and brain–computer interface research at <strong>BrainCo</strong> and worked on machine learning for biosignals at <strong>Apple</strong>.<br /><br />I earned my <strong>PhD at MIT</strong>, focusing on Human–AI Interaction, self-supervised learning, and interfaces for human memory and attention. Before MIT, I earned an MSc in Mathematical Modelling and Scientific Computing at <strong>Oxford</strong>.';
+	'I’m a <strong>researcher, engineer, and designer</strong>. I like following a question from its mathematical foundations through experiments and working software, then building ways for other people to explore it.<br /><br />My <strong>independent research</strong> includes new attention mechanisms, small language models that calculate with visual scratchpads, and gravitational physics, especially black holes. I write papers, train models, and build the systems and interfaces that put those ideas to the test. I also make interactive books, artificial-life simulations, and visual experiments that let people explore mathematics, physics, and computation for themselves.<br /><br />I’m <strong>Chief AI Architect for Global Finance at Caterpillar</strong>, where I design and build AI products, develop shared infrastructure, and teach engineers and leaders. Previously, I led wearable AI and brain–computer interface research at <strong>BrainCo</strong> and worked on machine learning for biosignals at <strong>Apple</strong>.<br /><br />I earned my <strong>PhD at MIT</strong>, focusing on Human–AI Interaction, self-supervised learning, and interfaces for human memory and attention. Before MIT, I earned an MSc in Mathematical Modelling and Scientific Computing at <strong>Oxford</strong>.';
 export const links: ProfileLink[] = [
 	{
 		label: 'GitHub',
@@ -51,7 +51,7 @@ export const projectSections: ProjectSection[] = [
 	{
 		id: 'physics-research',
 		title: 'Physics Research',
-		description: 'Black hole horizons, gravitational imaging, and interference geometry.'
+		description: 'Gravitational waves, black holes, gravitational imaging, and interference geometry.'
 	},
 	{
 		id: 'artificial-life-research',
@@ -213,6 +213,31 @@ export const projects: Project[] = [
 		img: '/media/macmac.jpg',
 		video: null,
 		section: 'ai-ml-research'
+	},
+	{
+		title: 'Gravitational Fronts',
+		href: 'https://neovand.github.io/gravitational-fronts/',
+		repo: 'https://github.com/NeoVand/gravitational-fronts',
+		desc: 'I derived an exact formula for the energy a gravitational shock leaves in matter in equilibrium. It gives a sum rule for gravitational wave absorption and a sequence of inequalities that Schwarzschild and Kerr black holes violate. For a near-light-speed flyby, I found that a nonspinning black hole can absorb up to 59 times the energy predicted by the leading slow-tide formula. An independent calculation using black hole perturbation theory confirmed the result.',
+		highlights: [
+			'sum rule for gravitational wave absorption',
+			'inequalities that Schwarzschild and Kerr black holes violate',
+			'up to 59 times the energy'
+		],
+		tags: [
+			'research',
+			'general relativity',
+			'impulsive gravitational fronts',
+			'null energy',
+			'tidal heating',
+			'gravitational waves'
+		],
+		accent: '#96ceff',
+		ground: 'linear-gradient(135deg,#0c1727,#060a12)',
+		img: '/media/gravitational-fronts.jpg',
+		video: '/media/gravitational-fronts.mp4',
+		links: [{ label: 'Paper', href: 'https://arxiv.org/abs/2612.16383' }],
+		section: 'physics-research'
 	},
 	{
 		title: 'Black Hole Spin Limit',
@@ -740,6 +765,18 @@ export const projects: Project[] = [
 	}
 ];
 export const preprints: Paper[] = [
+	{
+		slug: 'gravitational-fronts',
+		title: 'Absorption of impulsive gravitational fronts by matter and by black holes',
+		venue: 'arXiv · 2026',
+		pdf: '/papers/gravitational-fronts.pdf',
+		arxiv: 'https://arxiv.org/abs/2612.16383',
+		pages: 24,
+		pageSize: { width: 720, height: 1019 },
+		authors: 'Mostafa ‘Neo’ Mohsenvand',
+		abstract:
+			'An impulsive plane-fronted gravitational wave, the shock wave of a massless particle or of a body boosted to the speed of light, leaves in a body in equilibrium an energy fixed by the null energy that crosses its front. We prove this for minimally coupled test matter, to all orders in the strength of the wave. The formula has three consequences. First, the cross-section of any such body for gravitational waves obeys a sum rule, the counterpart of the Thomas–Reiche–Kuhn rule for light, and a bound set by its mass and its size. Second, the energies left by fronts of successive multipole degree are moments of a non-negative measure when the averaged null energy condition holds, and so obey a chain of inequalities. Schwarzschild and Kerr black holes break it, and so do absorbing surfaces in flat space. Third, in the probe limit the same sums give the energy that a Schwarzschild black hole absorbs from a passing body of large Lorentz factor, whatever the ratio of the light-crossing time of the hole to the duration of the tide. At each order in Newton’s constant this is the term that grows fastest with the Lorentz factor. The known law, of seventh order, is exceeded by a factor that reaches 59, and the first correction, a tail term of eighth order, is found in closed form. A direct calculation in black-hole perturbation theory confirms both.'
+	},
 	{
 		slug: 'gravitational-camera',
 		title: 'Gravitational Camera: A Thought Experiment',
