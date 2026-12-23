@@ -92,11 +92,12 @@ export const projects: Project[] = [
 		title: 'Cold Check',
 		href: 'https://neovand.github.io/cold-check/',
 		repo: 'https://github.com/NeoVand/cold-check',
-		desc: 'We developed a method that learns which constraints hold in solved examples, then uses those constraints to fill in a partial solution. Fitting the Sudoku rule to solved 9×9 boards took 15–22 milliseconds on one CPU core. It solved all 412,786 Sudoku-Extreme puzzles on each of three fits, using search only when the rule could no longer force a move. The same rule solved test boards from 4×4 to 25×25 without retraining.',
+		desc: 'We showed how to learn an algorithm by training Cold Attention to check finished answers. We order the checks so each step uses only facts established earlier. The same rule can then build an answer from scratch. For breadth-first search, we trained on graphs of up to 16 nodes and their final search trees. The rule built correct trees level by level on graphs 64 times larger. Across nine CLRS-30 tasks, each rule took 18–491 ms to fit on one CPU core and passed every held-out test.',
 		highlights: [
-			'15–22 milliseconds on one CPU core',
-			'all 412,786 Sudoku-Extreme puzzles on each of three fits',
-			'4×4 to 25×25 without retraining'
+			'learn an algorithm',
+			'check finished answers',
+			'graphs 64 times larger',
+			'passed every held-out test'
 		],
 		tags: [
 			'ai',
